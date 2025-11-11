@@ -1,0 +1,21 @@
+{
+  "name": "geschichte-nrw",
+  "version": "0.1.0",
+  "private": true,
+  "main": "App.tsx",
+  "scripts": {
+    "start": "expo start",
+    "web-build": "expo export:web",
+    "netlify:build": "expo export:web"
+  },
+  "dependencies": {
+    "expo": "~51.0.0",
+    "react": "18.2.0",
+    "react-native": "0.74.0",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/native-stack": "^6.9.17"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
